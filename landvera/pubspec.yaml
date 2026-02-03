@@ -1,0 +1,54 @@
+name: landvera
+description: "LandVera - Land Verified Era. A cross-platform mobile and web application for land records, GPS navigation, and property marketplace."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  flutter_riverpod: ^2.6.1
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.5
+  
+  # Maps and Location
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  
+  # Firebase
+  firebase_core: ^3.9.0
+  firebase_auth: ^5.4.0
+  firebase_app_check: ^0.3.2+2
+  google_sign_in: ^6.2.2
+  
+  # Networking
+  dio: ^5.7.0
+  
+  # Utilities
+  equatable: ^2.0.7
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  connectivity_plus: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  
+  # Property-Based Testing
+  glados: ^1.1.1
+
+flutter:
+  uses-material-design: true
